@@ -1,0 +1,25 @@
+@import "tailwindcss";
+* {
+  font-family: Outfit;
+}
+:root {
+  --lighthover: #fcf4ff;
+  --dark-hover: #2a004a;  /* kebab-case is the standard convention */
+  --dark-theme: #11001f;
+  --shadow-black: 4px 4px 0 #000;
+  --shadow-white: 4px 4px 0 #fff;
+}
+
+.font-Ovo {
+  font-family: Ovo;
+}
+.bg-opacity-50 {
+  opacity: 50%;
+}
+/* Define a new class for your card */
+.Lighthover:hover {
+  background-color: var(--lighthover);
+}
+.shadow-black:hover{
+  box-shadow: var(--shadow-black);
+}
